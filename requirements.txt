@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+transformers
+torch
+torchvision
+pillow
+python-multipart
+opencv-python
+pytesseract
+pillow
+better_profanity
